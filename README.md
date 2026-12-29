@@ -5,6 +5,13 @@ exploring, and visualizing tabular data. It supports CSV and Excel files,
 missing-value inspection and handling, duplicate removal, descriptive
 statistics, and interactive Plotly charts.
 
+## Prueba con 100 lotes
+
+Activa **Try the 100-lot example** para probar la aplicación con datos ficticios sin subir archivos.
+Elige **Drop rows with missing values** y activa **Remove duplicate rows**.
+De las 103 filas iniciales, deben quedar 96 lotes con un peso válido.
+La [guía en español](examples/estadistica/README.md) incluye un verificador para el CSV exportado.
+
 ## Installation
 
 Requires Python 3.10 or newer.
@@ -13,8 +20,17 @@ Requires Python 3.10 or newer.
 git clone https://github.com/ilKodda/DataPilot.git
 cd DataPilot
 python -m venv .venv
-source .venv/bin/activate  # Windows: .venv\Scripts\activate
+source .venv/bin/activate  # macOS / Linux
 python -m pip install -r requirements.txt
+```
+
+On Windows, run the following from the DataPilot folder in PowerShell.
+These commands do not require changing your execution policy.
+
+```powershell
+py -3.12 -m venv .venv
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
+.\.venv\Scripts\python.exe -m streamlit run app.py
 ```
 
 ## Run the web app
